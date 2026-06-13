@@ -1,10 +1,11 @@
+import type { BadgeTone } from '../components/ui/Badge';
 import type {
   Area,
   Demand,
   DemandFilters,
   Priority,
   Status,
-} from '../types/demand';
+} from '../types/Demand';
 
 export interface DashboardMetrics {
   total: number;
@@ -119,8 +120,8 @@ export function buildDashboardMetrics(demands: Demand[]): DashboardMetrics {
   };
 }
 
-export function getPriorityTone(priority: Priority) {
-  const toneMap: Record<Priority, string> = {
+export function getPriorityTone(priority: Priority): BadgeTone {
+  const toneMap: Record<Priority, BadgeTone> = {
     Baixa: 'success',
     Média: 'warning',
     Alta: 'danger',
@@ -130,8 +131,8 @@ export function getPriorityTone(priority: Priority) {
   return toneMap[priority];
 }
 
-export function getStatusTone(status: Status) {
-  const toneMap: Record<Status, string> = {
+export function getStatusTone(status: Status): BadgeTone {
+  const toneMap: Record<Status, BadgeTone> = {
     Aberta: 'info',
     'Em andamento': 'accent',
     Concluída: 'success',

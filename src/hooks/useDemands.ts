@@ -14,7 +14,7 @@ import type {
   DemandFormValues,
   Priority,
   Status,
-} from '../types/demand';
+} from '../types/Demand';
 
 const STORAGE_KEY = 'smartflow_ads_demands';
 
@@ -143,3 +143,4 @@ export function useDemands() {
     clearFilters,
   };
 }
+

@@ -1,4 +1,4 @@
-import type { Demand } from '../types/demand';
+import type { Demand } from '../types/Demand';
 
 const now = Date.now();
 const hour = 1000 * 60 * 60;
@@ -60,3 +60,4 @@ export const initialDemands: Demand[] = [
     createdAt: new Date(now - hour * 48).toISOString(),
   },
 ];
+

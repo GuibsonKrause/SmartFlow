@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-type BadgeTone =
+export type BadgeTone =
   | 'neutral'
   | 'info'
   | 'accent'

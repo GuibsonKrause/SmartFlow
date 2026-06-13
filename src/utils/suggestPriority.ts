@@ -1,4 +1,4 @@
-import type { PrioritySuggestion } from '../types/demand';
+import type { PrioritySuggestion } from '../types/Demand';
 
 interface PriorityRule {
   keywords: string[];
@@ -24,30 +24,30 @@ const priorityRules: PriorityRule[] = [
       'indisponivel',
       'indisponível',
     ],
-    priority: 'Critica',
+    priority: 'Crítica',
     riskLevel: 'Alto',
     reason:
-      'Foram identificados termos ligados a indisponibilidade, risco operacional ou seguranca.',
+      'Foram identificados termos ligados a indisponibilidade, risco operacional ou segurança.',
     recommendation:
-      'Priorizar atendimento imediato, validar impacto e acionar a equipe responsavel.',
+      'Priorizar atendimento imediato, validar impacto e acionar a equipe responsável.',
   },
   {
     keywords: ['problema', 'falha', 'atraso', 'cliente reclamou', 'instavel', 'instável'],
     priority: 'Alta',
     riskLevel: 'Alto',
     reason:
-      'O texto indica falha relevante ou impacto perceptivel na operacao e na experiencia do cliente.',
+      'O texto indica falha relevante ou impacto perceptível na operação e na experiência do cliente.',
     recommendation:
-      'Tratar com alta prioridade e acompanhar ate a estabilizacao do processo.',
+      'Tratar com alta prioridade e acompanhar até a estabilização do processo.',
   },
   {
     keywords: ['melhoria', 'ajuste', 'otimizacao', 'otimização', 'evolucao', 'evolução'],
-    priority: 'Media',
+    priority: 'Média',
     riskLevel: 'Moderado',
     reason:
-      'A demanda sugere melhoria de processo ou ganho de produtividade sem indicio forte de incidente.',
+      'A demanda sugere melhoria de processo ou ganho de produtividade sem indício forte de incidente.',
     recommendation:
-      'Planejar na fila de evolucao e alinhar prazo com a area solicitante.',
+      'Planejar na fila de evolução e alinhar prazo com a área solicitante.',
   },
 ];
 
@@ -84,9 +84,10 @@ export function suggestPriority(
     priority: 'Baixa',
     riskLevel: 'Baixo',
     reason:
-      'Nao foram encontrados termos de urgencia ou criticidade, indicando demanda de rotina.',
+      'Não foram encontrados termos de urgência ou criticidade, indicando demanda de rotina.',
     keywords: [],
     recommendation:
-      'Registrar a solicitacao e seguir o fluxo normal de priorizacao da equipe.',
+      'Registrar a solicitação e seguir o fluxo normal de priorização da equipe.',
   };
 }
+
